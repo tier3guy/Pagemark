@@ -611,6 +611,9 @@ export default function Landing(props: Props) {
         </div>
         <div className="wordarea">
           <Dots kind="word" />
+          <p className="footcredit text-center mt-3">
+            Made with 💙 by <a href="https://tier3guy.com" target="_blank" rel="noopener noreferrer" className="underline">tier3guy</a>.
+          </p>
         </div>
       </footer>
       <button className="savelink" onClick={() => go("saved")}>
