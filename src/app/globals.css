@@ -563,6 +563,7 @@ nav button[aria-current],
   background-color: var(--brand);
 }
 [data-slot="switch"] {
+  flex: 0 0 38px;
   width: 38px !important;
   height: 22px !important;
   padding: 2px;
@@ -645,7 +646,11 @@ nav button[aria-current],
 }
 .toggle {
   flex: 1;
+  min-width: 0;
   cursor: pointer;
+}
+.toggle > span {
+  min-width: 0;
 }
 .segments {
   background: #f3f4f8;

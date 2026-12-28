@@ -853,7 +853,7 @@ body {
   font-size: 1.35rem;
 }
 .by-years .toggle {
-  flex: 0 0 auto;
+  flex: 0 1 auto;
   font-size: 0.9rem;
 }
 .subject-choice {
