@@ -1,0 +1,7 @@
+node_modules
+.next
+src/generated
+public
+data
+out
+package-lock.json

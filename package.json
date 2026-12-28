@@ -1,0 +1,46 @@
+{
+  "name": "pagemark",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "node scripts/prepare.mjs && node scripts/dev.mjs",
+    "build": "node scripts/prepare.mjs && next build --webpack",
+    "test": "node scripts/prepare.mjs && node --import tsx --test tests/*.test.ts",
+    "start": "node scripts/start.mjs",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@clerk/nextjs": "^7.15.3",
+    "@fontsource-variable/dm-sans": "^5.2.0",
+    "@fontsource-variable/source-serif-4": "^5.2.0",
+    "@hugeicons/core-free-icons": "^4.5.1",
+    "@hugeicons/react": "^1.1.11",
+    "@next/env": "16.5.3",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "framer-motion": "^12.23.0",
+    "idb": "^8.0.3",
+    "next": "16.5.3",
+    "pg": "^8.23.1",
+    "qrcode.react": "^4.2.0",
+    "radix-ui": "^1.4.3",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "tailwind-merge": "^3.3.0",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.0",
+    "@types/node": "^24.0.0",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "prettier": "^3.6.0",
+    "tailwindcss": "^4.1.0",
+    "tsx": "^4.20.0",
+    "typescript": "~5.9.3"
+  }
+}

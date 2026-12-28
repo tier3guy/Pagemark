@@ -1,0 +1,13 @@
+.next/
+out/
+node_modules/
+.env*
+!.env.example
+*.tsbuildinfo
+*.sqlite*
+.local/
+next-env.d.ts
+*.log
+src/proxy.ts
+src/app/api/progress/route.ts
+src/generated/
