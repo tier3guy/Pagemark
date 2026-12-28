@@ -571,11 +571,12 @@ nav button[aria-current],
 [data-slot="switch-thumb"] {
   width: 16px !important;
   height: 16px !important;
+  background-color: white;
   box-shadow: 0 1px 2px #0002;
+  transform: translateX(0);
 }
 [data-slot="switch-thumb"][data-state="checked"] {
   transform: translateX(16px);
-  translate: 0;
 }
 .setup {
   padding: 21px 25px 18px;
