@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.night, .night *));
 @font-face {
   font-family: Geist;
   src: url("/fonts/geist.woff2") format("woff2");
@@ -8,13 +9,13 @@
 @theme inline {
   --font-sans: Geist, Arial, sans-serif;
   --color-primary: var(--brand);
-  --color-primary-foreground: white;
-  --color-input: #cfd2df;
-  --color-background: white;
+  --color-primary-foreground: var(--primary-foreground);
+  --color-input: var(--input);
+  --color-background: var(--paper);
   --color-foreground: var(--ink);
   --color-border: var(--line);
   --color-ring: var(--brand);
-  --color-accent: #f3f4fb;
+  --color-accent: var(--accent);
   --color-accent-foreground: var(--ink);
   --color-muted-foreground: var(--muted);
   --animate-shimmer-slide: shimmer-slide var(--speed) ease-in-out infinite alternate;
@@ -49,6 +50,9 @@
   --brand: #205bfa;
   --brand-deep: #164ddb;
   --tint: #eff5ff;
+  --primary-foreground: white;
+  --input: #cfd2df;
+  --accent: #f3f4fb;
 }
 * {
   border-color: var(--line);
